@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Random Quote</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      padding: 50px;
+      background: #f5f5f5;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Random Quote Generator</h1>
+
+<p id="quote">Click the button</p>
+
+<button onclick="newQuote()">New Quote</button>
+
+<script>
+
+const quotes = [
+"Stay hungry, stay foolish.",
+"Done is better than perfect.",
+"Small steps every day.",
+"Make it simple.",
+"Consistency beats motivation."
+];
+
+function newQuote(){
+let random = Math.floor(Math.random()*quotes.length);
+document.getElementById("quote").innerText = quotes[random];
+}
+
+</script>
+
+</body>
+</html>
